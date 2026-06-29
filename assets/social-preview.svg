@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">api-cache-control-doctor</title>
+  <desc id="desc">CLI checker for API HTTP caching documentation quality</desc>
+  <rect width="1200" height="630" fill="#082f49"/>
+  <circle cx="1025" cy="125" r="210" fill="#22c55e" opacity="0.24"/>
+  <circle cx="145" cy="520" r="230" fill="#facc15" opacity="0.18"/>
+  <text x="80" y="170" fill="#bbf7d0" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">zero-dependency CLI</text>
+  <text x="80" y="270" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800">api-cache-control-doctor</text>
+  <text x="84" y="350" fill="#e0f2fe" font-family="Arial, Helvetica, sans-serif" font-size="34">Audit Cache-Control, ETag, CDN, Vary, and 304 docs</text>
+  <rect x="80" y="420" width="900" height="86" rx="18" fill="#0f172a" stroke="#38bdf8"/>
+  <text x="116" y="474" fill="#fde68a" font-family="Menlo, Consolas, monospace" font-size="30">npx api-cache-control-doctor docs/caching.md</text>
+</svg>
